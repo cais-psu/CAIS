@@ -103,7 +103,7 @@
   publisher: Robotics and Computer-Integrated Manufacturing
   date: '2026-08-01'
   link: https://doi.org/hbqq4q
-  citation_count: 21
+  citation_count: 22
   volume: '100'
   pages: '103245'
   gsid: secQmYUAAAAJ
@@ -195,7 +195,7 @@
   publisher: 2026 18th International Workshop on Discrete Event Systems (WODES)
   date: '2026-06-08'
   link: https://ieeexplore.ieee.org/abstract/document/11598152/
-  citation_count: 4
+  citation_count: 5
   pages: 139-144
   gsid: secQmYUAAAAJ
   plugin: sources.py
@@ -364,7 +364,7 @@
   publisher: IEEE Transactions on Automation Science and Engineering
   date: '2026-01-01'
   link: https://doi.org/hbgxjm
-  citation_count: 11
+  citation_count: 12
   gsid: secQmYUAAAAJ
   plugin: sources.py
   file: sources.yaml
@@ -742,7 +742,7 @@
     (CASE)
   date: '2024-08-28'
   link: https://doi.org/g97zp4
-  citation_count: 98
+  citation_count: 101
   pages: 3940-3946
   gsid: secQmYUAAAAJ
   plugin: sources.py
@@ -785,7 +785,7 @@
     (CASE)
   date: '2024-08-28'
   link: https://doi.org/g97zp3
-  citation_count: 61
+  citation_count: 62
   pages: 2581-2587
   gsid: secQmYUAAAAJ
   plugin: sources.py
@@ -1274,7 +1274,7 @@
   date: '2023-04-18'
   link: https://doi.org/g97zp7
   scholar_id: secQmYUAAAAJ:TFP_iSt0sucC
-  citation_count: 53
+  citation_count: 54
   doi: 10.1080/00207543.2023.2200567
   DOI: 10.1080/00207543.2023.2200567
   volume: '62'
@@ -1573,7 +1573,7 @@
   publisher: IEEE Access
   date: '2021-01-01'
   link: https://doi.org/gndb9n
-  citation_count: 139
+  citation_count: 140
   volume: '9'
   pages: 44247-44265
   gsid: secQmYUAAAAJ
@@ -1740,7 +1740,7 @@
   publisher: IEEE Access
   date: '2020-01-01'
   link: https://doi.org/gndckt
-  citation_count: 323
+  citation_count: 326
   volume: '8'
   pages: 107781-107801
   gsid: secQmYUAAAAJ

@@ -103,7 +103,7 @@
   publisher: Robotics and Computer-Integrated Manufacturing
   date: '2026-08-01'
   link: https://doi.org/hbqq4q
-  citation_count: 22
+  citation_count: 24
   volume: '100'
   pages: '103245'
   gsid: secQmYUAAAAJ
@@ -195,7 +195,7 @@
   publisher: 2026 18th International Workshop on Discrete Event Systems (WODES)
   date: '2026-06-08'
   link: https://ieeexplore.ieee.org/abstract/document/11598152/
-  citation_count: 5
+  citation_count: 6
   pages: 139-144
   gsid: secQmYUAAAAJ
   plugin: sources.py
@@ -402,7 +402,7 @@
   type: article-journal
   date: '2026-01-01'
   link: https://www.sciencedirect.com/science/article/pii/S1367578826000295
-  citation_count: 2
+  citation_count: 3
   volume: '62'
   pages: '101073'
   gsid: secQmYUAAAAJ
@@ -430,7 +430,7 @@
   publisher: 2025 IEEE 64th Conference on Decision and Control (CDC)
   date: '2025-12-01'
   link: https://doi.org/hbqq4r
-  citation_count: 6
+  citation_count: 7
   pages: 1220-1226
   gsid: secQmYUAAAAJ
   plugin: sources.py
@@ -534,7 +534,7 @@
     (CASE)
   date: '2025-08-17'
   link: https://doi.org/g97zvn
-  citation_count: 25
+  citation_count: 26
   pages: 2088-2095
   gsid: secQmYUAAAAJ
   plugin: sources.py
@@ -742,7 +742,7 @@
     (CASE)
   date: '2024-08-28'
   link: https://doi.org/g97zp4
-  citation_count: 101
+  citation_count: 103
   pages: 3940-3946
   gsid: secQmYUAAAAJ
   plugin: sources.py
@@ -785,7 +785,7 @@
     (CASE)
   date: '2024-08-28'
   link: https://doi.org/g97zp3
-  citation_count: 62
+  citation_count: 63
   pages: 2581-2587
   gsid: secQmYUAAAAJ
   plugin: sources.py
@@ -1035,7 +1035,7 @@
   date: '2023-10-13'
   link: https://doi.org/gtnt8g
   scholar_id: secQmYUAAAAJ:isC4tDSrTZIC
-  citation_count: 36
+  citation_count: 37
   doi: 10.1002/bte2.20230023
   DOI: 10.1002/bte2.20230023
   volume: '2'
@@ -1108,7 +1108,7 @@
     (CASE)
   date: '2023-08-26'
   link: https://doi.org/g97zp8
-  citation_count: 25
+  citation_count: 26
   pages: 1-6
   gsid: secQmYUAAAAJ
   plugin: sources.py
@@ -1204,7 +1204,7 @@
   publisher: IEEE Robotics &amp; Automation Magazine
   date: '2023-06-01'
   link: https://doi.org/g97zqc
-  citation_count: 46
+  citation_count: 47
   volume: '30'
   issue: '2'
   pages: 109-112
@@ -1573,7 +1573,7 @@
   publisher: IEEE Access
   date: '2021-01-01'
   link: https://doi.org/gndb9n
-  citation_count: 140
+  citation_count: 141
   volume: '9'
   pages: 44247-44265
   gsid: secQmYUAAAAJ
@@ -1740,7 +1740,7 @@
   publisher: IEEE Access
   date: '2020-01-01'
   link: https://doi.org/gndckt
-  citation_count: 326
+  citation_count: 328
   volume: '8'
   pages: 107781-107801
   gsid: secQmYUAAAAJ

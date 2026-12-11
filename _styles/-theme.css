@@ -1,25 +1,27 @@
 [data-dark=false] {
-  --primary: #0795d9;
-  --secondary: #7dd3fc;
-  --text: #000000;
+  --primary: #0b67a6;
+  --secondary: #38bdf8;
+  --text: #172033;
   --background: #ffffff;
-  --background-alt: #fafafa;
-  --light-gray: #e0e0e0;
-  --gray: #808080;
+  --background-alt: #f5f8fb;
+  --light-gray: #dfe7ef;
+  --gray: #697586;
   --dark-gray: #404040;
-  --overlay: #00000020;
+  --overlay: #10243a16;
+  --ink-blue: #12324a;
 }
 
 [data-dark=true] {
-  --primary: #0795d9;
+  --primary: #67b7e6;
   --secondary: #075985;
-  --text: #ffffff;
-  --background: #181818;
-  --background-alt: #1c1c1c;
-  --light-gray: #404040;
-  --gray: #808080;
+  --text: #edf4f8;
+  --background: #121a22;
+  --background-alt: #18232d;
+  --light-gray: #344453;
+  --gray: #9aaabd;
   --dark-gray: #b0b0b0;
   --overlay: #ffffff10;
+  --ink-blue: #d9edf7;
 }
 
 :root {
@@ -36,9 +38,9 @@
   --bold: 600;
   --spacing: 2;
   --compact: 1.5;
-  --rounded: 3px;
-  --shadow: 0 0 10px 0 var(--overlay);
-  --transition: 0.2s ease;
+  --rounded: 10px;
+  --shadow: 0 10px 30px var(--overlay);
+  --transition: 0.22s ease;
 }
 
 /*# sourceMappingURL=-theme.css.map */

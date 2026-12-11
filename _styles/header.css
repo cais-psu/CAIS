@@ -5,9 +5,7 @@ header {
   flex-wrap: wrap;
   gap: 20px;
   padding: 20px;
-  border-bottom: 1px solid var(--light-gray);
-  background: color-mix(in srgb, var(--background) 92%, transparent) !important;
-  backdrop-filter: blur(14px);
+  box-shadow: var(--shadow);
   position: sticky !important;
   top: 0;
   z-index: 10 !important;
@@ -91,18 +89,15 @@ nav {
   flex-wrap: wrap;
   gap: 10px;
   font-family: var(--heading);
-  text-transform: none;
+  text-transform: uppercase;
 }
 
 nav > a {
-  padding: 8px 10px;
-  border-radius: 7px;
-  font-size: 0.95rem;
+  padding: 5px;
 }
 
 nav > a:hover {
   color: var(--primary);
-  background: var(--background-alt);
 }
 
 @media (max-width: 700px) {

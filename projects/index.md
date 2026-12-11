@@ -1,8 +1,8 @@
 ---
 title: "Projects"
-nav: false
-order: 1
-tooltip: "Software, datasets, and more"
+nav:
+  order: 1
+  tooltip: "Software, datasets, and more"
 ---
 
 
